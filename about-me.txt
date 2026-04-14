@@ -2,4 +2,5 @@ Name: Dmitry
 Group: 9/1IS-224
 Favorite subject: Algoritm and programming
 Hobby: Sex
+what i wont to teach: work to with git and GIThub 
  
